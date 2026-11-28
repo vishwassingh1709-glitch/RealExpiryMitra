@@ -1,3 +1,4 @@
+JSJCTU
 # 🌿 ExpiryMitra — Complete Grocery Inventory & Expiry Management
 
 ExpiryMitra is a modern, full-stack grocery inventory, expiry date tracking, and POS sales application. It combines mobile-first UI design inspired directly by grocery store workflows with computer vision OCR, Google Gemini AI, Firebase Firestore persistence, and real-time inventory management.
